@@ -44,7 +44,7 @@ asal, melainkan hasil rumus.
 flowchart LR
     A["Pertemuan 3<br/>Layout & Styling"] --> B["Pertemuan 4<br/>Tema & Widget Reusable"]
     B --> C["Pertemuan 5<br/>Form & Firebase"]
-    C --> D["Pertemuan 8<br/>REST API & Lokalisasi"]
+    C --> D["Pertemuan 8<br/>REST API & Penyimpanan Lokal"]
     style A fill:#02569B,color:#fff,stroke:none
     style B fill:#0175C2,color:#fff,stroke:none
     style C fill:#FFA000,color:#fff,stroke:none
@@ -115,7 +115,7 @@ Aplikasi untuk menguji **GET, POST, PUT, PATCH, DELETE** ke
 
 - Tab **User** dengan ID khusus **1557**, tab **Admin** dengan ID khusus **850**
 - Halaman detail untuk user dan admin
-- Dua bahasa: Indonesia dan Inggris (`l10n`)
+- Data disimpan lokal sebagai file JSON, ada tombol reset ke data awal
 - Data disimpan lokal dengan `shared_preferences` dan `path_provider`
 
 ```text
@@ -124,7 +124,7 @@ lib/
 ├── models/            # User, Admin
 ├── services/          # pemanggilan API dipisah dari UI
 ├── screens/           # user tab, admin tab, detail
-├── l10n/              # terjemahan ID & EN
+├── l10n/              # terjemahan ID & EN (belum dipasang ke UI)
 └── main.dart
 ```
 
