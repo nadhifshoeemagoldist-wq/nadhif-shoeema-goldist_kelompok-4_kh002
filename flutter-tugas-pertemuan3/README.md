@@ -46,11 +46,11 @@ Aplikasi ini disusun menggunakan struktur hirarki widget berikut:
 
 1. Clone repository ini:
    ```bash
-   git clone https://github.com/nadhifshoeemagoldist-wq/Tugas_Layout_Flutter.git
+   git clone https://github.com/nadhifshoeemagoldist-wq/nadhif-shoeema-goldist_kelompok-4_kh002.git
    ```
 2. Masuk ke direktori proyek:
    ```bash
-   cd Tugas_Layout_Flutter
+   cd nadhif-shoeema-goldist_kelompok-4_kh002/flutter-tugas-pertemuan3
    ```
 3. Unduh dependensi Flutter:
    ```bash

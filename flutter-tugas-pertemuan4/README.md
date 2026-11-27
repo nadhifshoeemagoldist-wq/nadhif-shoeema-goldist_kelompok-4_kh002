@@ -39,8 +39,8 @@ lib/
 
 1. Clone repository ini:
    ```bash
-   git clone https://github.com/nadhifshoeemagoldist-wq/tugas_pertemuan4.git
-   cd tugas_pertemuan4
+   git clone https://github.com/nadhifshoeemagoldist-wq/nadhif-shoeema-goldist_kelompok-4_kh002.git
+   cd nadhif-shoeema-goldist_kelompok-4_kh002/flutter-tugas-pertemuan4
    ```
 
 2. Unduh dependencies:
