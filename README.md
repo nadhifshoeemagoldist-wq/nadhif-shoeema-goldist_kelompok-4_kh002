@@ -21,8 +21,6 @@
 
 ---
 
-## Tentang Repo
-
 Repo buat nyimpen tugas-tugas Mobile Programming, semuanya dikerjain pakai Flutter.
 Satu folder satu pertemuan, dan masing-masing adalah project Flutter utuh yang
 bisa dijalankan sendiri.
