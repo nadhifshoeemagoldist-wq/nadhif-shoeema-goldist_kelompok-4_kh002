@@ -43,7 +43,7 @@ Menyusun kartu profil mahasiswa dengan `Scaffold`, `Center`, `Container`,
 lebar kartu 360, sudut melengkung 19.5, dan ukuran logo 70. Rincian
 perhitungan ada di README folder ini.
 
-[`flutter-tugas-pertemuan3`](flutter-tugas-pertemuan3)
+[`tugas-pertemuan3`](tugas-pertemuan3)
 </details>
 
 <details>
@@ -54,7 +54,7 @@ Kartu profil dengan kode yang dipisah ke tema (`theme/app_theme.dart`) dan
 tombol reusable (`widgets/app_button.dart`). Tombolnya membuka profil GitHub
 melalui `url_launcher`.
 
-[`flutter-tugas-pertemuan4`](flutter-tugas-pertemuan4)
+[`tugas-pertemuan4`](tugas-pertemuan4)
 </details>
 
 <details>
@@ -66,7 +66,7 @@ Setiap kolom divalidasi, misalnya kode barang harus berupa angka minimal
 6 digit dan berakhiran `085`, sedangkan jumlah stok tidak boleh negatif.
 Tanggal dipilih lewat date picker.
 
-[`flutter-tugas-pertemuan5`](flutter-tugas-pertemuan5)
+[`tugas-pertemuan5`](tugas-pertemuan5)
 </details>
 
 <details>
@@ -79,7 +79,7 @@ User 1557 dan Admin 850. Perubahan data disimpan lokal dalam bentuk file JSON,
 dan tersedia tombol untuk mengembalikan data ke kondisi awal. Logika jaringan
 dipisah ke folder `services/`.
 
-[`flutter-tugas-pertemuan8`](flutter-tugas-pertemuan8)
+[`tugas-pertemuan8`](tugas-pertemuan8)
 </details>
 
 ## Tech Stack
@@ -94,7 +94,7 @@ dipisah ke folder `services/`.
 
 ```bash
 git clone https://github.com/nadhifshoeemagoldist-wq/nadhif-shoeema-goldist_kelompok-4_kh002.git
-cd nadhif-shoeema-goldist_kelompok-4_kh002/flutter-tugas-pertemuan8
+cd nadhif-shoeema-goldist_kelompok-4_kh002/tugas-pertemuan8
 flutter pub get
 flutter run
 ```

@@ -57,7 +57,7 @@ android_backup/            # salinan cadangan konfigurasi Gradle
 
 ```bash
 git clone https://github.com/nadhifshoeemagoldist-wq/nadhif-shoeema-goldist_kelompok-4_kh002.git
-cd nadhif-shoeema-goldist_kelompok-4_kh002/flutter-tugas-pertemuan5
+cd nadhif-shoeema-goldist_kelompok-4_kh002/tugas-pertemuan5
 flutter pub get
 flutter run
 ```

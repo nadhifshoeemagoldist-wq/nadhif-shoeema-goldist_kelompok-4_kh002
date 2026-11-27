@@ -50,7 +50,7 @@ Aplikasi ini disusun menggunakan struktur hirarki widget berikut:
    ```
 2. Masuk ke direktori proyek:
    ```bash
-   cd nadhif-shoeema-goldist_kelompok-4_kh002/flutter-tugas-pertemuan3
+   cd nadhif-shoeema-goldist_kelompok-4_kh002/tugas-pertemuan3
    ```
 3. Unduh dependensi Flutter:
    ```bash
