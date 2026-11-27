@@ -8,8 +8,7 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // Digit terakhir NIM 20240801085 = 5 (Ganjil)
-    // Warna background: Colors.tealAccent[100]
+    // Digit terakhir NIM 20240801085 = 5 (ganjil) -> pastel hijau/toska
     return MaterialApp(
       title: 'Tugas Layout Flutter',
       debugShowCheckedModeBanner: false,
@@ -27,21 +26,28 @@ class HomePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    const String nim = '20240801085';
+
+    // Skor = (2 digit terakhir NIM) + 50
+    final int skor = int.parse(nim.substring(nim.length - 2)) + 50;
+
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Kartu Mahasiswa'),
+        title: const Text('Kartu Praktikan'),
         backgroundColor: Colors.teal,
         foregroundColor: Colors.white,
         centerTitle: true,
       ),
-      // Memposisikan ProfileCard di tengah layar
-      body: const Center(
-        child: ProfileCard(
-          nama: 'NADHIF SHOEEMA GOLDIST',
-          nim: '20240801085',
-          hobi: 'Coding & Gaming',
-          skorAktivitas: 135, // 85 + 50 = 135
-        ),
+      body: Column(
+        mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+        children: [
+          ProfileCard(
+            nama: 'Nadhif Shoeema Goldist',
+            nim: nim,
+            hobi: 'Coding & Gaming',
+            skorAktivitas: skor,
+          ),
+        ],
       ),
     );
   }

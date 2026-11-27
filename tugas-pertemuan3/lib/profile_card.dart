@@ -16,17 +16,15 @@ class ProfileCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // Perhitungan NIM: 20240801085
-    // Lebar Kartu = 320.0 + (8 * 5) = 360.0
-    // Sudut Melengkung = 12.0 + (5 * 1.5) = 19.5
-    // Ukuran Logo = 60.0 + (5 * 2) = 70.0
-    // Jarak Pemisah = 15.0 + 5 = 20.0
-    // Skor Aktivitas = 85 + 50 = 135
+    // Digit diambil dari NIM yang diterima lewat constructor
+    final int digitTerakhir = int.parse(nim[nim.length - 1]);
+    final int digitKeDua = int.parse(nim[nim.length - 2]);
 
-    const double lebarKartu = 360.0;
-    const double sudutMelengkung = 19.5;
-    const double ukuranLogo = 70.0;
-    const double jarakPemisah = 20.0;
+    // Rumus dari soal
+    final double lebarKartu = 320.0 + (digitKeDua * 5);
+    final double sudutMelengkung = 12.0 + (digitTerakhir * 1.5);
+    final double ukuranLogo = 60.0 + (digitTerakhir * 2);
+    final double jarakPemisah = 15.0 + digitTerakhir;
 
     return Container(
       width: lebarKartu,
@@ -36,7 +34,7 @@ class ProfileCard extends StatelessWidget {
         borderRadius: BorderRadius.circular(sudutMelengkung),
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withOpacity(0.12),
+            color: Colors.black.withValues(alpha: 0.2),
             blurRadius: 10.0,
             offset: const Offset(0, 4),
           ),
@@ -46,32 +44,37 @@ class ProfileCard extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          // Header Kartu
+          // Header: logo di kiri, judul dan nama di kanan
           Row(
             children: [
-              FlutterLogo(
-                size: ukuranLogo,
+              Container(
+                padding: const EdgeInsets.all(8.0),
+                decoration: BoxDecoration(
+                  color: Colors.teal.shade50,
+                  borderRadius: BorderRadius.circular(sudutMelengkung),
+                  border: Border.all(color: Colors.teal, width: 1.5),
+                ),
+                child: FlutterLogo(size: ukuranLogo),
               ),
-              const SizedBox(width: jarakPemisah),
+              SizedBox(width: jarakPemisah),
               Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
-                  children: const [
-                    Text(
-                      'KARTU MAHASISWA',
+                  children: [
+                    const Text(
+                      'Kartu Praktikan',
                       style: TextStyle(
-                        fontSize: 14.0,
+                        fontSize: 16.0,
                         fontWeight: FontWeight.bold,
                         color: Colors.teal,
-                        letterSpacing: 0.5,
                       ),
                     ),
-                    SizedBox(height: 2.0),
+                    const SizedBox(height: 4.0),
                     Text(
-                      'Identitas Resmi',
-                      style: TextStyle(
-                        fontSize: 12.0,
-                        color: Colors.grey,
+                      nama,
+                      style: const TextStyle(
+                        fontSize: 14.0,
+                        fontWeight: FontWeight.w600,
                       ),
                     ),
                   ],
@@ -80,62 +83,43 @@ class ProfileCard extends StatelessWidget {
             ],
           ),
 
-          // Pemisah
           const Padding(
             padding: EdgeInsets.symmetric(vertical: 12.0),
-            child: Divider(
-              thickness: 1.5,
-              color: Colors.black12,
-            ),
+            child: Divider(thickness: 1.5),
           ),
 
-          // Detail Identitas
-          Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              _buildDetailRow('Nama', nama),
-              _buildDetailRow('NIM', nim),
-              _buildDetailRow('Hobi', hobi),
-              _buildDetailRow('Skor Aktivitas', skorAktivitas.toString()),
-            ],
-          ),
+          // Detail identitas
+          _baris('NIM', nim),
+          _baris('Hobi', hobi),
+          _baris('Skor Aktivitas', skorAktivitas.toString()),
         ],
       ),
     );
   }
 
-  Widget _buildDetailRow(String label, String value) {
+  Widget _baris(String label, String nilai) {
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 4.0),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           SizedBox(
-            width: 105.0,
+            width: 110.0,
             child: Text(
               label,
               style: const TextStyle(
                 fontSize: 13.0,
                 fontWeight: FontWeight.w600,
-                color: Colors.black54,
               ),
             ),
           ),
-          const Text(
-            ': ',
-            style: TextStyle(
-              fontSize: 13.0,
-              fontWeight: FontWeight.w600,
-              color: Colors.black54,
-            ),
-          ),
+          const Text(': ', style: TextStyle(fontWeight: FontWeight.w600)),
           Expanded(
             child: Text(
-              value,
+              nilai,
               style: const TextStyle(
                 fontSize: 13.0,
-                fontWeight: FontWeight.bold,
-                color: Colors.black87,
+                fontWeight: FontWeight.w600,
               ),
             ),
           ),
